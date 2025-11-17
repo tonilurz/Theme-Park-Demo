@@ -1,0 +1,17 @@
+D:\UAT Computer Programming Grad\Demo Assignment 2\bin\Debug\net10.0-windows\Demo Assignment 2.exe
+D:\UAT Computer Programming Grad\Demo Assignment 2\bin\Debug\net10.0-windows\Demo Assignment 2.deps.json
+D:\UAT Computer Programming Grad\Demo Assignment 2\bin\Debug\net10.0-windows\Demo Assignment 2.runtimeconfig.json
+D:\UAT Computer Programming Grad\Demo Assignment 2\bin\Debug\net10.0-windows\Demo Assignment 2.dll
+D:\UAT Computer Programming Grad\Demo Assignment 2\bin\Debug\net10.0-windows\Demo Assignment 2.pdb
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo_Assignment_2.ThemePark.resources
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.csproj.GenerateResource.cache
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.AssemblyInfoInputs.cache
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.AssemblyInfo.cs
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.csproj.CoreCompileInputs.cache
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.dll
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\refint\Demo Assignment 2.dll
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.pdb
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo Assignment 2.genruntimeconfig.cache
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\ref\Demo Assignment 2.dll
+D:\UAT Computer Programming Grad\Demo Assignment 2\obj\Debug\net10.0-windows\Demo_Assignment_2.Properties.Resources.resources
